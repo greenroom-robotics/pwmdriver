@@ -2,8 +2,8 @@
 name = "pwmdriver"
 channels = [
   "az://stgrcondachannel.blob.core.windows.net/general",
-  "https://prefix.dev/robostack-kilted",
   "https://prefix.dev/conda-forge",
+  "https://prefix.dev/robostack-kilted",
 ]
 platforms = ["linux-64", "linux-aarch64"]
 preview = ["pixi-build"]
@@ -21,7 +21,7 @@ extras = ["test"]
 
 [package.build.backend]
 name = "pixi-build-ros-gr"
-version = ">=0.5,<0.6"
+version = "*"
 
 [package.build.config]
 mode = "pixi-native"
