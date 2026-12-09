@@ -9,41 +9,40 @@ platforms = ["linux-64", "linux-aarch64"]
 preview = ["pixi-build"]
 
 [package]
-name = "pwmdriver"
-version = "1.1.4"
+name        = "pwmdriver"
+version     = "1.1.4"
 description = "ROS2 Driver for the Linux PWM Interface"
-license = "MIT"
-authors = ["Russ Webber <russ@rw.id.au>"]
+license     = "MIT"
+authors     = ["Russ Webber <russ@rw.id.au>"]
 
 [dependencies.pwmdriver]
 path   = "."
 extras = ["test"]
 
 [package.build.backend]
-name = "pixi-build-ros-gr"
+name    = "pixi-build-ros-gr"
 version = "*"
 
 [package.build.config]
-mode = "pixi-native"
-build-type = "ament_cmake"
-distro = "kilted"
+mode         = "pixi-native"
+build-type   = "ament_cmake"
 build-number = 1
 
 [package.host-dependencies]
-ros-kilted-ament-cmake = "*"
-ros-kilted-rclcpp = "*"
-ros-kilted-std-msgs = "*"
-fmt = "*"
+ros2-ament-cmake = "*"
+ros2-rclcpp      = "*"
+ros2-std-msgs    = "*"
+fmt              = "*"
 
 [package.run-dependencies]
-ros-kilted-rclcpp = "*"
-ros-kilted-std-msgs = "*"
-fmt = "*"
+ros2-rclcpp   = "*"
+ros2-std-msgs = "*"
+fmt           = "*"
 
 [package.extra-dependencies.test]
-ros-dev-tools-meta = "*"
-fmt = "*"
-ros-kilted-ament-lint-auto = "*"
+ros2-dev-tools-meta  = "*"
+fmt                  = "*"
+ros2-ament-lint-auto = "*"
 
 [tasks]
 build = "colcon build --packages-select pwmdriver --symlink-install"
