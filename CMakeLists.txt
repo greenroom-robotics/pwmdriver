@@ -20,13 +20,13 @@ target_include_directories(${PROJECT_NAME} PUBLIC
   $<INSTALL_INTERFACE:include>)
 
 target_compile_features(${PROJECT_NAME} PUBLIC c_std_99 cxx_std_23)  # Require C99 and C++23
-ament_target_dependencies(${PROJECT_NAME}
-  rclcpp
+target_link_libraries(${PROJECT_NAME}
+  rclcpp::rclcpp
 )
 
-ament_target_dependencies(pwm_driver
-  rclcpp
-  std_msgs
+target_link_libraries(pwm_driver
+  rclcpp::rclcpp
+  ${std_msgs_TARGETS}
 )
 
 target_link_libraries(${PROJECT_NAME}
