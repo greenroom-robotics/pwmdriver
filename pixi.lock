@@ -486,7 +486,7 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-urdfdom-headers-3.0.0-py314h02e3bbf_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-yaml-cpp-vendor-9.2.1-np2py314h53a0733_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-64/ros2-zstd-cmake-module-0.33.4-np2py314h53a0733_30.conda
-      - conda_source: pwmdriver[874fb629] @ .
+      - conda_source: pwmdriver[a2af0370] @ .
       linux-aarch64:
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-action-msgs-2.4.5-np2py314hd5366fc_102.conda
       - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-builtin-interfaces-2.4.5-np2py314hd5366fc_102.conda
@@ -962,7 +962,7 @@ environments:
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-urdfdom-headers-3.0.0-py314he64b795_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-yaml-cpp-vendor-9.2.1-np2py314h36e155a_30.conda
       - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-zstd-cmake-module-0.33.4-np2py314h36e155a_30.conda
-      - conda_source: pwmdriver[35151e3f] @ .
+      - conda_source: pwmdriver[62a344fe] @ .
 packages:
 - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-action-msgs-2.4.5-np2py314hf11b1ed_102.conda
   subdir: linux-64
@@ -2120,6 +2120,21 @@ packages:
   license: Apache-2.0
   size: 26809
   timestamp: 1797472703799
+- conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
+  subdir: noarch
+  sha256: 70ea8564c7ceb134615dda28dca3e4d6792b944b862d98f7dae9030c88550e33
+  md5: b098dedae8a6abd10d3dc49571acd35d
+  constrains:
+  - ros2-distro-mutex 0.22.* lyrical_*
+  - libboost 1.90.*
+  - libboost-devel 1.90.*
+  - libboost-headers 1.90.*
+  - libboost-python 1.90.*
+  - libboost-python-devel 1.90.*
+  - libopencv 5.0.0.*
+  license: LicenseRef-Greenroom-Proprietary
+  size: 2393
+  timestamp: 1797392085759
 - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/mold-linker-0.1.0-h4616a5c_1.conda
   subdir: noarch
   sha256: 55898fa555faf574e31e478eb1ef485171895bedf02de39b239abb51149174a8
@@ -17010,7 +17025,7 @@ packages:
   run_exports: {}
   size: 28904
   timestamp: 1792753715326
-- conda_source: pwmdriver[35151e3f] @ .
+- conda_source: pwmdriver[62a344fe] @ .
   variants:
     c_compiler_version: '15.2'
     cxx_compiler_version: '15.2'
@@ -17107,6 +17122,7 @@ packages:
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-type-description-interfaces-2.4.5-np2py314hd5366fc_102.conda
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-unique-identifier-msgs-2.8.1-np2py314hd5366fc_102.conda
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-aarch64/ros2-zenoh-cpp-vendor-0.10.8-np2py314h35e4ca4_102.conda
+  - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
   - conda: https://prefix.dev/conda-forge/linux-aarch64/_openmp_mutex-4.5-20_gnu.conda
   - conda: https://prefix.dev/conda-forge/linux-aarch64/ast-serialize-0.13.1-py311h8ca180e_0.conda
   - conda: https://prefix.dev/conda-forge/linux-aarch64/bzip2-1.0.8-h4777abc_10.conda
@@ -17306,7 +17322,7 @@ packages:
   - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-spdlog-vendor-1.8.0-np2py314h6003f5c_30.conda
   - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-tracetools-8.10.2-np2py314h36e155a_30.conda
   - conda: https://prefix.dev/robostack-lyrical/linux-aarch64/ros2-uncrustify-vendor-3.2.0-np2py314h36e155a_30.conda
-- conda_source: pwmdriver[874fb629] @ .
+- conda_source: pwmdriver[a2af0370] @ .
   variants:
     c_compiler_version: '15.2'
     cxx_compiler_version: '15.2'
@@ -17403,6 +17419,7 @@ packages:
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-type-description-interfaces-2.4.5-np2py314hf11b1ed_102.conda
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-unique-identifier-msgs-2.8.1-np2py314hf11b1ed_102.conda
   - conda: az://stgrcondachannel.blob.core.windows.net/general/linux-64/ros2-zenoh-cpp-vendor-0.10.8-np2py314h2d82f3f_102.conda
+  - conda: az://stgrcondachannel.blob.core.windows.net/general/noarch/gr-ros-pins-0.22.0-lyrical_d2bd952_0.conda
   - conda: https://prefix.dev/conda-forge/linux-64/_openmp_mutex-4.5-20_gnu.conda
   - conda: https://prefix.dev/conda-forge/linux-64/ast-serialize-0.13.1-py311hf77984d_0.conda
   - conda: https://prefix.dev/conda-forge/linux-64/bzip2-1.0.8-hda65f42_10.conda
