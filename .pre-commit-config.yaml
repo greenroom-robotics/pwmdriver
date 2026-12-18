@@ -16,6 +16,6 @@ repos:
       - id: taplo-format
         files: (^|/)pixi\.toml$
   - repo: https://github.com/greenroom-robotics/gremlin-lints
-    rev: v0.1.0
+    rev: v0.1.1
     hooks:
       - id: no-ros-distro-pixi-deps
