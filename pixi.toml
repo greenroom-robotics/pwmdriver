@@ -3,7 +3,7 @@ name = "pwmdriver"
 channels = [
   "az://stgrcondachannel.blob.core.windows.net/general",
   "https://prefix.dev/conda-forge",
-  "https://prefix.dev/robostack-kilted",
+  "https://prefix.dev/robostack-lyrical",
 ]
 platforms = ["linux-64", "linux-aarch64"]
 preview = ["pixi-build"]
